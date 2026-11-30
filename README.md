@@ -191,7 +191,7 @@ Step by step for each client: [docs.pantheon.run/mcp/clients](https://docs.panth
 
 **Which channels can an agent read?** Telegram, WhatsApp and iMessage chats, including groups, plus files and meetings.
 
-**How does WhatsApp connect?** Pantheon links as a device on your Mac or iPhone. The connection runs on your own device, sends go out from it, and your WhatsApp messages never touch our servers.
+**How does WhatsApp connect?** Pantheon links as a device on your Mac or iPhone. The connection runs on your own device, and sends go out from it. Your messages, attachments and media are uploaded to Pantheon's servers so they appear in your account on the web and your other devices. See the [Privacy Policy](https://pantheon.run/policy/privacy).
 
 **Can the AI send messages?** Yes, as ordinary messages from your own account, while sending is on for that login (you choose on the consent screen) or the key has the `send` scope. You can turn it off at any time without signing in again.
 
